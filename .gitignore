@@ -1,0 +1,12 @@
+# Generated session data and reports — never commit
+reports/
+
+# Generated Metasploit RC scripts
+rc_scripts/
+
+# Generated web shell files
+web_shells/
+
+# Python
+__pycache__/
+*.pyc

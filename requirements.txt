@@ -1,0 +1,12 @@
+# Project Athena — Python dependencies
+#
+# Athena's core modules (attack.py, gather.py, report.py, validators.py)
+# use only the Python 3.8+ standard library. Nothing below is required
+# to run them.
+#
+# Optional: PDF report export in report.py. Install ONE of these
+# (uncomment the line you want). pdfkit also needs the wkhtmltopdf
+# system binary.
+#
+# weasyprint
+# pdfkit
