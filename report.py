@@ -286,7 +286,7 @@ def generate_html(sessions, meta):
 
   <h2 id="gather">6. Post-Exploitation (Gather)</h2>
   {"<p><em>No Gather session data loaded.</em></p>" if not gather else f'''
-  <p>Post-exploitation modules executed: {", ".join(gather.get("sections",{{}}).keys()) or "none recorded"}.</p>
+  <p>Post-exploitation modules executed: {", ".join(gather.get("sections",{}).keys()) or "none recorded"}.</p>
   <p>Target OS context: <code>{gather.get("target_os","unknown")}</code></p>
   '''}
 
